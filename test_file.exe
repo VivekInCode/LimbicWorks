@@ -1,0 +1,21 @@
+
+This is a test executable file for the Limbic Project.
+
+Embedded tokens and keys:
+- Standard token: D4jLTD2k0YfwOqYcbMOmglzUvs66mdzz
+- Long token: xsd9db3EDe7DwxTI378jKP1nctuCJZkU68KoB9cu
+- Bearer abAZR6CH7iKtmaUaE9qWvM4HjqcQhnaDC45ujGbZ
+- api_key: twC3EVFsGG5jDqXAB0isWcZV1KZAK9S0
+- token="GwyNAbhXWnz36r5K8l4Xnlp7ALIwkEEPsxTb85Gf"
+- Hex hash: 7D410E3BFF61FB100A60F8E02989B5991039A107E09BFA97283DFCB34F1CFB3E
+
+Additional random data:
+- Random string 1: nqgNA3Z11CFgyyBbkhaP
+- Random string 2: giMGGLpkdniwWlFd5csvr2XsJ
+- Short string: 0eyQDjrZdm1zvNB  # This should be filtered out (< 20 chars)
+
+Binary section (simulated):
+Some binary data: \x00\x01\x02\x03
+Another token: YXfXATWCbnJzjAicbLTZ2G0UruxeFjOibek
+
+End of file.
